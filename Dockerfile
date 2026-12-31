@@ -1,5 +1,5 @@
 # LSIO makes a very nice nginx container.
-FROM ghcr.io/linuxserver/nginx:latest@sha256:989a40c65e631267d3c196e6dc4e8bf72bde7e7a25c43e1e0b2b178a47e32a5b
+FROM ghcr.io/linuxserver/nginx:latest@sha256:ba1e198920862b9bb6687b2edd642ceb3ccd48cbe626b489d32d032282d5b28c
 
 ARG INSTALL_PACKAGES=gzip
 # Install custom packages.
